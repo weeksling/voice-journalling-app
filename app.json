@@ -2,11 +2,18 @@
   "expo": {
     "name": "Voice Journal",
     "slug": "voice-journal",
+    "owner": "mweeksdev",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "scheme": "voice-journal",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/REPLACE_WITH_PROJECT_ID"
+    },
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -14,11 +21,13 @@
     },
     "ios": {
       "supportsTablet": true,
+      "bundleIdentifier": "com.mweeksdev.voicejournal",
       "infoPlist": {
         "NSMicrophoneUsageDescription": "Voice Journal needs microphone access to record your journal entries."
       }
     },
     "android": {
+      "package": "com.mweeksdev.voicejournal",
       "adaptiveIcon": {
         "backgroundColor": "#FAFAF8",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -40,7 +49,10 @@
       ]
     ],
     "extra": {
-      "apiUrl": "http://localhost:3001"
+      "apiUrl": "http://localhost:3001",
+      "eas": {
+        "projectId": "REPLACE_WITH_PROJECT_ID"
+      }
     }
   }
 }

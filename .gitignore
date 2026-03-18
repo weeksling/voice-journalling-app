@@ -45,3 +45,9 @@ backend/uploads/
 # generated native folders
 /ios
 /android
+
+# test coverage
+coverage/
+
+# EAS
+google-service-account.json

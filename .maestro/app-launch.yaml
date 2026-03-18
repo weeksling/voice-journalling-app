@@ -1,0 +1,11 @@
+appId: com.mweeksdev.voicejournal
+---
+
+# Smoke test: Verify the app launches and shows the home screen.
+# Run with: maestro test .maestro/app-launch.yaml
+# Prerequisite: Install Maestro CLI (https://maestro.mobile.dev/)
+#   curl -Ls "https://get.maestro.mobile.dev" | bash
+# Then run a development build on a simulator/emulator.
+
+- launchApp
+- assertVisible: "Tap to record"

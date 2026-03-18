@@ -1,0 +1,25 @@
+appId: com.mweeksdev.voicejournal
+---
+
+# E2E test: Verify the recording flow works end-to-end.
+# Note: Microphone access must be pre-granted on the simulator,
+# or this test will hang on the permission dialog.
+
+- launchApp
+
+# Verify home screen
+- assertVisible: "Tap to record"
+
+# Start recording
+- tapOn: "●"
+
+# Verify recording state
+- assertVisible: "Tap to stop"
+
+# Wait a moment for some audio to record
+- swipe:
+    direction: UP
+    duration: 2000
+
+# Stop recording
+- tapOn: "Tap to stop"
